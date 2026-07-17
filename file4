@@ -1,0 +1,40 @@
+1. Linux is an open-source operating system.
+2. It is widely used for servers and cloud computing.
+3. Linux provides security and stability.
+4. The terminal is a powerful tool in Linux.
+5. The pwd command shows the current directory.
+6. The ls command lists files and directories.
+7. The cd command changes the current directory.
+8. The mkdir command creates a new directory.
+9. The rmdir command removes an empty directory.
+10. The touch command creates an empty file.
+11. The cp command copies files and directories.
+12. The mv command moves or renames files.
+13. The rm command deletes files and directories.
+14. The cat command displays file contents.
+15. The less command views files page by page.
+16. The head command shows the first lines of a file.
+17. The tail command shows the last lines of a file.
+18. The grep command searches for patterns in files.
+19. The find command searches for files and directories.
+20. The locate command quickly finds files.
+21. The chmod command changes file permissions.
+22. The chown command changes file ownership.
+23. The whoami command displays the current user.
+24. The id command shows user and group IDs.
+25. The history command displays previous commands.
+26. The clear command clears the terminal screen.
+27. The ps command shows running processes.
+28. The top command monitors system resources.
+29. The kill command terminates a process.
+30. The df command shows disk usage.
+31. The du command shows directory size.
+32. The free command displays memory usage.
+33. The ping command checks network connectivity.
+34. The curl command transfers data from servers.
+35. The wget command downloads files from the internet.
+36. The tar command archives files.
+37. The gzip command compresses files.
+38. The unzip command extracts ZIP archives.
+39. The systemctl command manages system services.
+40. Practice Linux commands every day to improve your skills.
